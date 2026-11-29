@@ -207,3 +207,7 @@ is missing, Figure 6 is skipped with a message.
   and a new estimate," *Ann. Statist.*, vol. 16, no. 2, pp. 808–841, 1988.
 - D. B. Percival and A. T. Walden, *Spectral Analysis for Physical Applications*.
   Cambridge, U.K.: Cambridge Univ. Press, 1993.
+
+## License
+
+The code is released under the MIT License. See `LICENSE`.
